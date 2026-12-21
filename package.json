@@ -1,0 +1,13 @@
+{
+  "name": "neowise-candidate-triage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
